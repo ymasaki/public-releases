@@ -58,5 +58,5 @@ macOS 14.0 以降（arm64）
 
 macOS 15.0 以降（x86_64 / arm64）
 
-**[最新版をダウンロード（0.45.20）](https://github.com/ymasaki/public-releases/releases/download/local.remoteapps.mac-0.45.20-185/local.remoteapps.mac-0.45.20-185.zip)**
+**[最新版をダウンロード（0.45.21）](https://github.com/ymasaki/public-releases/releases/download/local.remoteapps.mac-0.45.21-186/local.remoteapps.mac-0.45.21-186.zip)**
 <!-- app:local.remoteapps.mac:end -->
