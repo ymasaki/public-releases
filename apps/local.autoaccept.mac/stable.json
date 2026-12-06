@@ -3,18 +3,18 @@
   "appID": "local.autoaccept.mac",
   "channel": "stable",
   "version": "0.1.0",
-  "build": 31,
-  "commit": "49ed2d2fa0e08f574584212d8f35604e8454d7eb",
+  "build": 35,
+  "commit": "cb17fda1033889ef8007c8ccea2cfc9952cf6d28",
   "notes": [
     "アプリ内で最新版を受け取り、更新できるようになりました。"
   ],
-  "minimumSystemVersion": "14.0",
+  "minimumSystemVersion": "15.0",
   "architectures": [
     "arm64"
   ],
   "asset": {
-    "url": "https://github.com/ymasaki/public-releases/releases/download/local.autoaccept.mac-0.1.0-31/local.autoaccept.mac-0.1.0-31.zip",
-    "size": 856883,
-    "sha256": "1bb76813b6f6a01e45195f9385142c6ad5ec5044e013c8b530c8c9f25ad0d703"
+    "url": "https://github.com/ymasaki/public-releases/releases/download/local.autoaccept.mac-0.1.0-35/local.autoaccept.mac-0.1.0-35.zip",
+    "size": 859549,
+    "sha256": "6f7fdc0690f7901ae24a048521fed4a575c4372f8098a8018e060687d4079778"
   }
 }

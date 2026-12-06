@@ -42,11 +42,11 @@ ZIP を開き、DropSync.app を「アプリケーション」フォルダへ移
 
 <img src="assets/local.autoaccept.mac.png" width="80" height="80" alt="AutoAccept">
 
-リムーバブルディスクへのアクセス確認やクラッシュレポートを自動で許可・閉じるMacアプリです。
+リムーバブルディスクへのアクセス確認を自動で許可するMacアプリです。
 
-macOS 14.0 以降（arm64）
+macOS 15.0 以降（arm64）
 
-**[最新版をダウンロード（0.1.0）](https://github.com/ymasaki/public-releases/releases/download/local.autoaccept.mac-0.1.0-31/local.autoaccept.mac-0.1.0-31.zip)**
+**[最新版をダウンロード（0.1.0）](https://github.com/ymasaki/public-releases/releases/download/local.autoaccept.mac-0.1.0-35/local.autoaccept.mac-0.1.0-35.zip)**
 <!-- app:local.autoaccept.mac:end -->
 
 <!-- app:local.remoteapps.mac:start -->
