@@ -60,3 +60,15 @@ macOS 15.0 以降（x86_64 / arm64）
 
 **[最新版をダウンロード（0.45.23）](https://github.com/ymasaki/public-releases/releases/download/local.remoteapps.mac-0.45.23-188/local.remoteapps.mac-0.45.23-188.zip)**
 <!-- app:local.remoteapps.mac:end -->
+
+<!-- app:app.dropalbum.desktop:start -->
+## DropAlbum
+
+<img src="assets/app.dropalbum.desktop.png" width="80" height="80" alt="DropAlbum">
+
+Dropboxの写真とビデオを撮影日順に閲覧するMacアプリです。
+
+macOS 14.0 以降（arm64）
+
+**[最新版をダウンロード（1.0.0）](https://github.com/ymasaki/public-releases/releases/download/app.dropalbum.desktop-1.0.0-11/app.dropalbum.desktop-1.0.0-11.zip)**
+<!-- app:app.dropalbum.desktop:end -->
