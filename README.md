@@ -72,3 +72,15 @@ macOS 14.0 以降（arm64）
 
 **[最新版をダウンロード（1.0.0）](https://github.com/ymasaki/public-releases/releases/download/app.dropalbum.desktop-1.0.0-13/app.dropalbum.desktop-1.0.0-13.zip)**
 <!-- app:app.dropalbum.desktop:end -->
+
+<!-- app:local.blazenote.privateapp:start -->
+## BlazeNote
+
+<img src="assets/local.blazenote.privateapp.png" width="80" height="80" alt="BlazeNote">
+
+文章や表、画像、PDF をまとめて整理し、すばやく検索できるノートアプリです。
+
+macOS 14.0 以降（arm64）
+
+**[最新版をダウンロード（1.0.0）](https://github.com/ymasaki/public-releases/releases/download/local.blazenote.privateapp-1.0.0-36/local.blazenote.privateapp-1.0.0-36.zip)**
+<!-- app:local.blazenote.privateapp:end -->
