@@ -70,5 +70,5 @@ Dropboxの写真とビデオを撮影日順に閲覧するMacアプリです。
 
 macOS 14.0 以降（arm64）
 
-**[最新版をダウンロード（1.0.0）](https://github.com/ymasaki/public-releases/releases/download/app.dropalbum.desktop-1.0.0-12/app.dropalbum.desktop-1.0.0-12.zip)**
+**[最新版をダウンロード（1.0.0）](https://github.com/ymasaki/public-releases/releases/download/app.dropalbum.desktop-1.0.0-13/app.dropalbum.desktop-1.0.0-13.zip)**
 <!-- app:app.dropalbum.desktop:end -->

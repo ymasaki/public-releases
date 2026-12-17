@@ -3,8 +3,8 @@
   "appID": "app.dropalbum.desktop",
   "channel": "stable",
   "version": "1.0.0",
-  "build": 12,
-  "commit": "338b401e0f3dc4ec9098ce3c992af629c09a3c80",
+  "build": 13,
+  "commit": "5ac2e332417985eb5dde6819b2d1b45c172609bd",
   "notes": [
     "アプリ内で最新版を受け取り、更新できるようになりました。"
   ],
@@ -13,8 +13,8 @@
     "arm64"
   ],
   "asset": {
-    "url": "https://github.com/ymasaki/public-releases/releases/download/app.dropalbum.desktop-1.0.0-12/app.dropalbum.desktop-1.0.0-12.zip",
-    "size": 3475260,
-    "sha256": "14a0fe02f4d6d9a9bacfe4c900192f4886fccfb7350708808119b903404ff60a"
+    "url": "https://github.com/ymasaki/public-releases/releases/download/app.dropalbum.desktop-1.0.0-13/app.dropalbum.desktop-1.0.0-13.zip",
+    "size": 3475273,
+    "sha256": "895264b6bce0b9de0fc2e51405c30f205142bcbfb69d5824766679a003b7ad3c"
   }
 }
