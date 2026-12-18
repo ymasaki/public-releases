@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "appID": "local.masaki.DevBoard",
   "channel": "stable",
-  "version": "0.140.50",
-  "build": 3899,
-  "commit": "e2c82f2452aa6873329d1938811d787397fc5d76",
+  "version": "0.140.51",
+  "build": 3900,
+  "commit": "6ee66dc7417c5b17ae9f1e9c935fb3a7ef1d4952",
   "notes": [
     "DevBoard を更新しました。"
   ],
@@ -13,8 +13,8 @@
     "arm64"
   ],
   "asset": {
-    "url": "https://github.com/ymasaki/public-releases/releases/download/local.masaki.DevBoard-0.140.50-3899/local.masaki.DevBoard-0.140.50-3899.zip",
-    "size": 82386226,
-    "sha256": "3f574505ebdb02b41355e92e00d25ebf5aded8bf6ac87525148f13afa869be56"
+    "url": "https://github.com/ymasaki/public-releases/releases/download/local.masaki.DevBoard-0.140.51-3900/local.masaki.DevBoard-0.140.51-3900.zip",
+    "size": 82386542,
+    "sha256": "67d32c2b47290b80a87af084485571bda39b3bb9e29f4e006751dbe296160aa3"
   }
 }
