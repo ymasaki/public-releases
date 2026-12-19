@@ -82,5 +82,5 @@ macOS 14.0 以降（arm64）
 
 macOS 14.0 以降（arm64）
 
-**[最新版をダウンロード（1.1.1）](https://github.com/ymasaki/public-releases/releases/download/local.blazenote.privateapp-1.1.1-46/local.blazenote.privateapp-1.1.1-46.zip)**
+**[最新版をダウンロード（1.1.2）](https://github.com/ymasaki/public-releases/releases/download/local.blazenote.privateapp-1.1.2-47/local.blazenote.privateapp-1.1.2-47.zip)**
 <!-- app:local.blazenote.privateapp:end -->
