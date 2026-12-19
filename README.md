@@ -28,9 +28,9 @@ ZIP を開き、DevBoard.app を「アプリケーション」フォルダへ移
 
 Dropbox と Mac のフォルダを同期するメニューバーアプリです。
 
-macOS 14.0 以降（arm64）
+macOS 15.0 以降（arm64）
 
-**[最新版をダウンロード（0.17.0）](https://github.com/ymasaki/public-releases/releases/download/com.yamamoto.DropSync-0.17.0-193/com.yamamoto.DropSync-0.17.0-193.zip)**
+**[最新版をダウンロード（0.18.0）](https://github.com/ymasaki/public-releases/releases/download/com.yamamoto.DropSync-0.18.0-209/com.yamamoto.DropSync-0.18.0-209.zip)**
 
 ZIP を開き、DropSync.app を「アプリケーション」フォルダへ移してください。以降の更新はアプリ内でお知らせします。
 <!-- dropsync:end -->
