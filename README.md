@@ -58,7 +58,7 @@ macOS 15.0 以降（arm64）
 
 macOS 15.0 以降（x86_64 / arm64）
 
-**[最新版をダウンロード（0.45.24）](https://github.com/ymasaki/public-releases/releases/download/local.remoteapps.mac-0.45.24-189/local.remoteapps.mac-0.45.24-189.zip)**
+**[最新版をダウンロード（0.45.25）](https://github.com/ymasaki/public-releases/releases/download/local.remoteapps.mac-0.45.25-190/local.remoteapps.mac-0.45.25-190.zip)**
 <!-- app:local.remoteapps.mac:end -->
 
 <!-- app:app.dropalbum.desktop:start -->
