@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "appID": "local.remoteapps.mac",
   "channel": "stable",
-  "version": "0.45.25",
-  "build": 190,
-  "commit": "75e00bc10deded5ea484b5142d0aa19d9cf2ad2c",
+  "version": "0.45.26",
+  "build": 191,
+  "commit": "18fc320663f1d133c6ce9002aacb0f7518e31773",
   "notes": [
     "アプリの使いやすさと安定性を改善しました。"
   ],
@@ -14,8 +14,8 @@
     "arm64"
   ],
   "asset": {
-    "url": "https://github.com/ymasaki/public-releases/releases/download/local.remoteapps.mac-0.45.25-190/local.remoteapps.mac-0.45.25-190.zip",
-    "size": 37106277,
-    "sha256": "7ecbce763561c3dedd6ff27ac47f811a75accf8203a420f679f83f0b3ca274c6"
+    "url": "https://github.com/ymasaki/public-releases/releases/download/local.remoteapps.mac-0.45.26-191/local.remoteapps.mac-0.45.26-191.zip",
+    "size": 37309536,
+    "sha256": "b5f531098a58317716d3f9d5bded3dfa97e34b2a70d45de146c81674517ea2fc"
   }
 }
