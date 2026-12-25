@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "appID": "local.blazenote.privateapp",
   "channel": "stable",
-  "version": "1.1.5",
-  "build": 52,
-  "commit": "c3478244d1826db65e4093a501e55c8a3ac197d7",
+  "version": "1.1.6",
+  "build": 53,
+  "commit": "9837d935803f2962309d0bb2292ce0d4772e2e54",
   "notes": [
     "BlazeNote の最新版です。更新前のノートと設定を引き継ぎます。"
   ],
@@ -13,8 +13,8 @@
     "arm64"
   ],
   "asset": {
-    "url": "https://github.com/ymasaki/public-releases/releases/download/local.blazenote.privateapp-1.1.5-52/local.blazenote.privateapp-1.1.5-52.zip",
-    "size": 2259359,
-    "sha256": "a1cf57dd53e3759804ab741279ad730f97e6722790c5fa02fca66459f9758a35"
+    "url": "https://github.com/ymasaki/public-releases/releases/download/local.blazenote.privateapp-1.1.6-53/local.blazenote.privateapp-1.1.6-53.zip",
+    "size": 2259581,
+    "sha256": "7da3ee0e9a6968d75bf9af56166241d3bddd46e27c45655e886318ecdffc9eb4"
   }
 }
