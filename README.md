@@ -15,7 +15,7 @@
 
 macOS 15 以降
 
-**[最新版をダウンロード（0.159.3）](https://github.com/ymasaki/public-releases/releases/download/local.masaki.DevBoard-0.159.3-4524/local.masaki.DevBoard-0.159.3-4524.zip)**
+**[最新版をダウンロード（0.160.1）](https://github.com/ymasaki/public-releases/releases/download/local.masaki.DevBoard-0.160.1-4530/local.masaki.DevBoard-0.160.1-4530.zip)**
 
 ZIP を開き、DevBoard.app を「アプリケーション」フォルダへ移してください。以降の新しい版はアプリ内でお知らせします。
 
