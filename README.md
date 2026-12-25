@@ -30,7 +30,7 @@ Dropbox と Mac のフォルダを同期するメニューバーアプリです�
 
 macOS 15.0 以降（arm64）
 
-**[最新版をダウンロード（0.18.0）](https://github.com/ymasaki/public-releases/releases/download/com.yamamoto.DropSync-0.18.0-209/com.yamamoto.DropSync-0.18.0-209.zip)**
+**[最新版をダウンロード（0.18.1）](https://github.com/ymasaki/public-releases/releases/download/com.yamamoto.DropSync-0.18.1-214/com.yamamoto.DropSync-0.18.1-214.zip)**
 
 ZIP を開き、DropSync.app を「アプリケーション」フォルダへ移してください。以降の更新はアプリ内でお知らせします。
 <!-- dropsync:end -->

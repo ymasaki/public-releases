@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "appID": "com.yamamoto.DropSync",
   "channel": "stable",
-  "version": "0.18.0",
-  "build": 209,
-  "commit": "93fdd31100789500b5c0d480ec29a21417d8304c",
+  "version": "0.18.1",
+  "build": 214,
+  "commit": "f783ccbb8ae3cd821c5a44d2c49fd68f924ae28c",
   "notes": [],
   "minimumSystemVersion": "15.0",
   "architectures": [
     "arm64"
   ],
   "asset": {
-    "url": "https://github.com/ymasaki/public-releases/releases/download/com.yamamoto.DropSync-0.18.0-209/com.yamamoto.DropSync-0.18.0-209.zip",
-    "size": 5217458,
-    "sha256": "d7a38f1005ddf821ff8cc786c7865769a3f3ef8b2f6c5f9a1cbb4734656af55c"
+    "url": "https://github.com/ymasaki/public-releases/releases/download/com.yamamoto.DropSync-0.18.1-214/com.yamamoto.DropSync-0.18.1-214.zip",
+    "size": 5211050,
+    "sha256": "2cbb1771cce19cca3ac2011232a813408109886371b26f26053707a907453e91"
   }
 }
